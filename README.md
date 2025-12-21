@@ -1,10 +1,9 @@
 # Hi, I’m Ayushi 👋
 
 🌱 Learning *Python basics, **C, and **DSA in Java*  
-💡 Passionate about *open-source contributions*  
+💡 Beginner Programmer| Aspiring Java Developer  
 ## Skills
 - *Languages:* Python, C, Java (DSA)  
 - *Tools:* Git & GitHub  
-## Goals
-- Contribute to *open-source projects*  
+## Goals 
 - Improve *programming and DSA skills*
